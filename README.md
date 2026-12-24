@@ -15,10 +15,6 @@ This download starts **empty**. It has no scans, devices, places or settings in 
 
 Your data stays on your PC, in a `data` folder next to the app. The map and address search need internet.
 
-## Rebuild it
-
-Install Go 1.22 or newer and run `source\build.bat`.
-
 ## Included work by others
 
 Leaflet 1.9.4 (map), and a maker list of IEEE address prefixes in Nmap's format.
